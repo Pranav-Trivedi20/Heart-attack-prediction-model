@@ -39,6 +39,9 @@ Model Used
 Logistic Regression
 
 Future Improvements
+
 Add more advanced models
+
 Improve dataset quality
+
 Build a simple web app interface
